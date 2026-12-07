@@ -9,6 +9,11 @@
   content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"
 >
 <style>
+  /* footer blends into the page background in both light and dark mode */
+  footer, footer.fixed-bottom, footer .container { background: transparent !important; background-color: transparent !important; border-top: none !important; }
+  footer, footer * { color: var(--global-text-color-light, #888) !important; }
+</style>
+<style>
   /* phone-friendly tweaks (screens narrower than 576px); desktop layout unchanged */
   @media (max-width: 575.98px) {
     .profile { max-width: 60%; margin-left: auto; margin-right: auto; }
