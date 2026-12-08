@@ -26,4 +26,4 @@ I work on making language models fairer and safer. I completed my Ph.D. at [Mila
 
 My research interests include natural language processing, LLM agents, and responsible AI — in particular measuring and mitigating social bias, making LLM agents safer, and reducing harms such as hallucination.
 
-If you want to chat, feel free to email me at [abdel.zayed.1@gmail.com](mailto:abdel.zayed.1@gmail.com).
+Most people call me Abdel. If you want to chat, feel free to email me at [abdel.zayed.1@gmail.com](mailto:abdel.zayed.1@gmail.com).
